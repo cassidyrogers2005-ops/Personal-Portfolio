@@ -157,6 +157,8 @@ a:hover {
         flex-direction: column;
         align-items: center;
     }
+
+    }
 }
 
 @media screen and (min-width:460px) {
@@ -209,14 +211,66 @@ a:hover {
     .closex {
         display: none;
     }
+    
 }
 
-.CTA {
-width: 1px;
+@media screen and (min-width: 768px) {
+   .container {
+    position: relative;
+}
+.image2 {
+    position: absolute;
+    left: 100px;
+    width: 500px;
+} 
 }
 
-.photo {
+
+.container {
+    position: relative;
+    
+}
+.image2 {
+    left: 100px;
+    width: 500px;
+    
+}
+
+.color-block {
+  background-color: #C38F8F;
+  color: #ffffff;            
+  width: 100%;               
+  min-height: 500px;         
+  max-height: 1212px;
+  padding: 20px;             
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: row;
+  overflow-y: visible;
+}
+
+.image-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; 
+}
+
+.acts {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.pinkbkg {
     background-color: #C38F8F;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
+
+.pattern {
     
-    
+}
+
+
+
