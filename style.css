@@ -130,16 +130,6 @@ a:hover {
     
 }
 
-.hero-background {
-    background-size: 100%;
-    color:#E5E3D8;
-    padding: 20px 0px;
-  background-image: url('./assets/heroimage_logo.png');
-  background-repeat: no-repeat;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
 
 @media screen and (min-width:460px) {
     .container {
@@ -148,18 +138,9 @@ a:hover {
         gap: 1.5rem;
         align-items: center;
     }
-    .hero-background {
-        background-size: 100%;
-        padding: 100px 0px;
-        background-image: url('./assets/heroimage_logo.png');
-        background-repeat: no-repeat;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
 
     }
-}
+
 
 @media screen and (min-width:460px) {
 .child2 {
@@ -218,11 +199,6 @@ a:hover {
    .container {
     position: relative;
 }
-.image2 {
-    position: absolute;
-    left: 100px;
-    width: 500px;
-} 
 }
 
 
@@ -231,22 +207,26 @@ a:hover {
     
 }
 .image2 {
-    left: 100px;
+    position: relative;
     width: 500px;
-    
+    margin: 0 auto;
 }
 
 .color-block {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 32px;
   background-color: #C38F8F;
   color: #ffffff;            
   width: 100%;               
   min-height: 500px;         
   max-height: 1212px;
   padding: 20px;             
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: row;
   overflow-y: visible;
+}
+
+.image-placeholder {
+    display: none;
 }
 
 .image-stack {
@@ -259,6 +239,21 @@ a:hover {
     display: flex;
     flex-direction: column;
     align-items: center;
+    max-width: 100%;
+    height: auto;
+    padding: .9%;
+    
+}
+
+.acts2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+    height: auto;
+    padding: .9%;
+    background-color:#C38F8F;
+    
 }
 
 .pinkbkg {
@@ -268,9 +263,115 @@ a:hover {
     align-items: center;
 }
 
-.pattern {
-    
+.responsive-img {
+  max-width: 100%; /* Shrinks to fit the screen/container width */
+  height: auto;    /* Keeps the original aspect ratio */
 }
 
 
 
+.intro {
+  display: flex;
+  flex-direction: column;
+  justify-self: right;
+  font-size: 27px;
+  color:#E5E3D8;
+  background-color:#C38F8F;
+} 
+
+
+.new {
+  padding: 0 20px;
+  font-size: 27px;
+  color:#E5E3D8;
+  background-color:#C38F8F;
+}
+
+.new-inner {
+  display: flex;
+  flex-direction: column;
+  max-width: 920px;
+}
+
+.title {
+
+font-size: 25px;
+color:#C38F8F;
+display: flex;
+flex-direction: column;
+align-items: center;
+
+}
+
+.desc{
+display: flex;
+flex-direction: column;
+justify-self: right;
+font-size: 27px;
+color:#C38F8F;
+
+}
+
+
+.container {
+
+font-size: 25px;
+color:#C38F8F;
+max-width: 1000px;      
+margin: 0 auto;         
+padding: 0 20px;        
+}
+
+body {
+  margin: 0; 
+}
+
+.outer-band {
+  background-color:#C38F8F;
+  color:#E5E3D8;
+  width: 100%;
+}
+
+.outer-band2 {
+  color:#C38F8F;
+  width: 100%;
+}
+
+.inner-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  font-size:25px;
+}
+
+.full-navbar {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 16px;
+}
+
+@media screen and (min-width: 1200px) {
+    .inner-content {
+        margin: 0 0 0 24px;
+    }
+    .color-block {
+        flex-direction: row;
+    }
+    .intro {
+        max-width: 25%;
+    }
+    .image-placeholder {
+        display: block;
+        min-width: 500px;
+        height: 400px;
+        margin-left: 72px;
+    }
+    .image2 {
+        position: absolute;
+        top: 200px;
+        left: 100px;
+        width: 500px;
+    }
+}
