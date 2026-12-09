@@ -479,7 +479,7 @@ font-weight: 600;
    
 
 
-/* desktop */
+/* Desktop */
 @media screen and (min-width: 1200px) {
     .inner-content {
         margin: 0 0 0 24px;
