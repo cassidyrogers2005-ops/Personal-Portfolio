@@ -1,22 +1,4 @@
-.horrible-text {
-    color:#C38F8F;
-    background-color: rgb(222, 172, 175);
-    font-size: 15px; 
-    text-align: center;
-    width: rem;
-    /* height:12rem; */
-    overflow: auto;
-    padding: 8px 16px;
-    border: 1px;
-    margin: 32px;
-    border: 1px;
-    border-style: solid;
-    border-color: green;
-    border-radius: 4px;
-    margin: 32px;
-    font-family: "Open Sans"
 
-    }
 
     body{
         font-family: "Montserrat";
@@ -24,47 +6,14 @@
  
     }
 
-    .horrible-text:hover {
-        cursor: pointer;
-        background-color: palevioletred;
-        border-style: dashed;
-    }
-
-    .horrible-text:active {
-        cursor: pointer;
-        background-color: color:#C38F8F;
-    }
-   
-
-.a {
-    display: flex; 
-flex-direction: row;
-justify-content: flex-end;
-align-items: flex-end;
-gap: 0.5rem;
-
-}
-
-
-
-
-
-a {
-    text-decoration: none;
-list-style-type: none;
-color:#C38F8F;
-font-family: Open Sans;
-
-}
-
 a:hover {
         cursor: pointer;
-        background-color: rgb(227, 185, 200);
+        background-color: rgb(206, 176, 186);
     }
 
     a:active {
         cursor: pointer;
-        background-color: #C38F8F;
+        background-color: #dbb9b9;
     }
 
 .pink {
@@ -97,6 +46,15 @@ a:hover {
     color:#E5E3D8;
 }
 
+.Copyright2 {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    flex-direction: column;
+    font-family: Open Sans;
+    color:#C38F8F;
+}
+
 .cass {
     font-size: 20px
 }
@@ -121,16 +79,18 @@ a:hover {
     
 }
 
-
-@media screen and (min-width:460px) {
-    .container {
-        display: flex;
-        flex-direction: row;
-        gap: 1.5rem;
-        align-items: center;
-    }
-
-    }
+.links {
+    display: flex; 
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0 10px;
+    font-size:40px;
+    color:#C38F8F
+    
+    
+}
 
 
 @media screen and (min-width:460px) {
@@ -140,8 +100,6 @@ a:hover {
         justify-content: center;
         align-items: center;
 }
-        
-
 }
 
 @media screen and (min-width:603px) {
@@ -154,43 +112,9 @@ a:hover {
     }
 }
 
-@media screen and (min-width:603px) {
-    .myname {
-        display: flex; 
-        justify-content:center;
-}
-}
 
-@media screen and (min-width: 768px) {
-    .navbar {
-        display: block;
-        background: none;
-        position: relative;
-        width: auto;
-        height: auto;
-        top: auto;
-        right: auto;
-        bottom: auto;
-        left: auto;
     
-    }
-}
 
-@media screen and (min-width: 768px) {
-    .hamburger {
-        display: none;
-    }
-    .closex {
-        display: none;
-    }
-    
-}
-
-@media screen and (min-width: 768px) {
-   .container {
-    position: relative;
-}
-}
 
 
 .container {
@@ -255,11 +179,9 @@ a:hover {
 }
 
 .responsive-img {
-  max-width: 100%; /* Shrinks to fit the screen/container width */
-  height: auto;    /* Keeps the original aspect ratio */
+  max-width: 100%; 
+  height: auto;    
 }
-
-
 
 .intro {
   display: flex;
@@ -310,7 +232,7 @@ font-size: 21px;
 color:#C38F8F;
 max-width: 1000px;      
 margin: 0 auto;         
-padding: 0 20px;         
+padding: 7%;         
 }
 
 body {
@@ -331,7 +253,7 @@ body {
 .inner-content {
   max-width: 1000px;
   margin: 0 auto;
-  padding: 20px;
+  padding: 40px;
   font-size:25px;
 }
 
@@ -361,6 +283,9 @@ body {
     align-items: center;
     padding: 20px 40px;
     color:#C38F8F;
+    position:relative;
+    z-index:100;
+
 }
 
 /* Logo */
@@ -417,11 +342,12 @@ body {
         gap: 25px;
 
         position: absolute;
-        top: 65px;
+        top: 100%;
         left: 0;
         width: 100%;
+        z-index:101;
 
-        background-color: #E5E3D8;
+        background-color: #e5caca;
 
         /* Animation starting position */
         max-height: 0;
@@ -449,7 +375,7 @@ body {
     display:flex;
     justify-content:space-between;
     align-items:center;
-    color:#E5E3D8;
+    color:#e5d8d9;
     padding: 25px 60px;
     width: 100px;
 }
@@ -496,6 +422,29 @@ font-weight: 600;
     color:#C38F8F;
 }
 
+.links1{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    width:-60%;
+    padding:5%;
+    font-size: 40px;
+    color:#C38F8F;
+    margin-top:-10px;
+}
+
+.LinksText{
+    color:#C38F8F;
+    text-align:center;
+    font-size:20px;
+    padding:3%;
+    margin-top:25px;
+
+
+}
+
 .footer-links {
     display:flex;
     flex-direction:column;
@@ -507,9 +456,39 @@ font-weight: 600;
     padding:0%;
 }
 
+.hero-banner {
+    position:relative;
+    width:100%;
+    z-index:1;
+}
 
+.hero-banner-text {
+    position:absolute;
+    top:30%;
+    left:50%; 
+    color:#E5E3D8;
+    font-size:20px;
+    gap:26px;
+    width:40%;
+    padding:2%;
+    margin-top:-20px;
+}
 
+/* CTA */
+.button {
 
+    display:inline-block;
+    top:30%;
+    left:50%; 
+    color:#E5E3D8;
+    font-size:18px;
+    gap:26px;
+    width:40%;
+    padding:2%;
+    margin-top:10px;
+    text-decoration: none;
+}
+   
 
 
 /* desktop */
@@ -558,7 +537,7 @@ font-weight: 600;
     padding:0%;
 }
 
-/* Sections of text */
+/* 2 Sections of text */
 .container {
 flex-direction:row;
 font-size: 25px;
@@ -568,6 +547,60 @@ margin: 0 auto;
 padding: 3%; 
 gap:150px;
 }
+
+.hero-banner {
+    position:relative;
+    width:100%;
+}
+
+.hero-banner-text {
+    position:absolute;
+    top:35%;
+    left:50%;
+    color:#E5E3D8;
+    font-size:40px;
+    width:80%;
+    max-width:800px;
+    min-width:600px;
+    transform: translate(-5%,10%);
+
+    /* CTA */
+ .button {
+
+    display:inline-block;
+    margin-top:25px;
+    padding:10px 250px;
+    font-size:25px;
+    border-radius:5px;
+    color:#E5E3D8;
+}
+
+}
+
+/* Links to socials on About Me page */
+.links1{
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    width:-60%;
+    padding:5%;
+    font-size: 70px;
+    color:#C38F8F;
+    margin-top:-50px;
+}
+
+.LinksText{
+    color:#C38F8F;
+    text-align:center;
+    font-size:30px;
+    padding:3%;
+    margin-top:25px;
+
+
+}
+
 
 
 
