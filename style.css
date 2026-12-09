@@ -303,10 +303,10 @@ color:#C38F8F;
 
 }
 
-
+/* Sections of text */
 .container {
 flex-direction:column;
-font-size: 25px;
+font-size: 21px;
 color:#C38F8F;
 max-width: 1000px;      
 margin: 0 auto;         
@@ -558,6 +558,7 @@ font-weight: 600;
     padding:0%;
 }
 
+/* Sections of text */
 .container {
 flex-direction:row;
 font-size: 25px;
@@ -569,5 +570,20 @@ gap:150px;
 }
 
 
+
+}
+
+.pinkbackground {
+    background-color:#C38F8F;
+}
+
+/* Footer logo centered */
+.pinkbackground2 {
+    background-color:#C38F8F;
+    display:flex;
+    flex-direction:row;
+    justify-content:center;
+    align-items:center;
+    padding:3%;
 
 }
