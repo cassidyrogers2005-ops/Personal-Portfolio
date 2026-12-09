@@ -1,38 +1,53 @@
 <!DOCTYPE html>
 <html>
-    <head>
+<head>
         <title>
             Cassidy Rogers Portfolio
         </title> 
         <link rel="stylesheet" href = "style.css" />
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
-
-
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+     <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+      
     </head>
-    <body> 
-        <div> 
 
-             <div class="CTA"></div>
+     <body> 
+
+
+        
+
+
+        <nav class="navbar">
+
             <div class="full-navbar">
                 <a href="/" style="display: inline-block;">
                     <img src="./assets/Untitled_Artwork 113.png" alt="Call to Action" style="border: none; max-width: 120px;">
                 </a>
 
-                <div class="a">
-                    
-                        <p><a href="/">Home</a></p>
-                        <p><a href="/About/">About</a></p>
-                        <p><a href="/Projects/">Projects</a></p>
-                        <p><a href="/Art/">Art</a></p>
-                        <p><a href="/Spreads/">Spreads</a></p>
-
-                    
-                </div>
             </div>
-        <br/>
-         
+
+        <input type="checkbox" id="menu-toggle">
+
+        <label for="menu-toggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+
+        <ul class="nav-links">
+            <p><a href="/">Home</a></p>
+            <p><a href="/About/">About</a></p>
+            <p><a href="/Projects/">Projects</a></p>
+            <p><a href="/Art/">Art</a></p>
+             <p><a href="/Spreads/">Spreads</a></p>
+
+        </ul>
+        </nav>
+
+
+        <div> 
+
         <img src="./assets/heroimage_logo.png" style=max-width:100%>
 
 
@@ -66,21 +81,23 @@
         <p>- Albert Einstein</p>
         </div>
 
-        <div class="Copyright">
-           
-            <p><a class="myname" href="/"> <h6> Cassidy Rogers</h6> </p>
-                </div>
-                
-            <div class="Copyright">
-                <p><a href="/">Home</a></p>
-                <p><a href="/About/">About</a></p>
-                <p><a href="/Projects/">Projects</a></p>
-                <p><a href="/Art/">Art</a></p>
-                <p><a href="/Spreads/">Spreads</a></p>
+        
 
-            </div>
 
-          <div class="Copyright">
+        <footer class="footer">
+
+         <ul class="footer-links">
+
+            <p><a href="/">Home</a></p>
+            <p><a href="/About/">About</a></p>
+            <p><a href="/Projects/">Projects</a></p>
+            <p><a href="/Art/">Art</a></p>
+             <p><a href="/Spreads/">Spreads</a></p>
+
+         </ul>
+        </footer>
+
+           <div class="Copyright">
         <a class="child2" href="https://www.instagram.com/cassidyrdesigns/"target="_blank" >
          <ion-icon name="logo-instagram"></ion-icon>
         </a> 
@@ -91,9 +108,10 @@
          </a> 
          <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
          <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+    
          </div> 
-
-         <div class="Copyright">
+         
+         <div class="footer">
 
          <h6> Copyright © 2026 Cassidy Rogers</h6>
         </div>
