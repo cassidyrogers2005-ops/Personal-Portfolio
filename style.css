@@ -6,6 +6,16 @@
  
     }
 
+    .thin {
+        font-family: "Montserrat";
+        font-weight:100;
+    }
+
+    .regular {
+        font-family: "Montserrat";
+        font-weight:400;
+    }
+
     .hover-text:hover {
         color:rgb(190, 87, 104);
         transform: scale(1.1);
