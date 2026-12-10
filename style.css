@@ -229,6 +229,16 @@ margin: 0 auto;
 padding: 7%;         
 }
 
+/* Sections of text */
+.containerwhite {
+flex-direction:column;
+font-size: 21px;
+color:#E5E3D8;
+max-width: 1000px;      
+margin: 0 auto;         
+padding: 7%;         
+}
+
 body {
   margin: 0; 
 }
@@ -463,9 +473,9 @@ font-weight: 600;
     top:30%;
     left:45%; 
     color:#E5E3D8;
-    font-size:26px;
+    font-size:35px;
     gap:26px;
-    width:60%;
+    width:54%;
     padding:2%;
     margin-top:-20px;
 }
@@ -484,6 +494,39 @@ font-weight: 600;
     padding:2%;
     margin-top:10px;
     text-decoration: none;
+}
+
+@media (max-width: 664px) {
+
+    .hero-banner-text {
+    position:absolute;
+    top:30%;
+    left:45%; 
+    color:#E5E3D8;
+    font-size:18px;
+    gap:26px;
+    width:54%;
+    padding:2%;
+    margin-top:-10px;
+}
+
+/* CTA */
+.button {
+
+    display:inline-block;
+    position:relative;
+    top:30%;
+    left:26%; 
+    color:#E5E3D8;
+    font-size:17px;
+    gap:26px;
+    width:40%;
+    padding:2%;
+    margin-top:10px;
+    text-decoration: none;
+}
+
+
 }
    
 
