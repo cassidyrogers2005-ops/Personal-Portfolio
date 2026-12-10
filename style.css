@@ -461,11 +461,11 @@ font-weight: 600;
 .hero-banner-text {
     position:absolute;
     top:30%;
-    left:50%; 
+    left:45%; 
     color:#E5E3D8;
-    font-size:20px;
+    font-size:26px;
     gap:26px;
-    width:40%;
+    width:60%;
     padding:2%;
     margin-top:-20px;
 }
@@ -474,10 +474,11 @@ font-weight: 600;
 .button {
 
     display:inline-block;
+    position:relative;
     top:30%;
-    left:50%; 
+    left:26%; 
     color:#E5E3D8;
-    font-size:18px;
+    font-size:24px;
     gap:26px;
     width:40%;
     padding:2%;
@@ -561,14 +562,19 @@ gap:150px;
     transform: translate(-5%,10%);
 
     /* CTA */
- .button {
+.button {
 
     display:inline-block;
-    margin-top:25px;
-    padding:10px 250px;
-    font-size:25px;
-    border-radius:5px;
+    position:relative;
+    top:30%;
+    left:26%; 
     color:#E5E3D8;
+    font-size:24px;
+    gap:26px;
+    width:40%;
+    padding:2%;
+    margin-top:10px;
+    text-decoration: none;
 }
 
 }
