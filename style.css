@@ -423,7 +423,7 @@ font-weight: 600;
     text-align:center;
     gap:26px;
     width:100%;
-    padding:7%;
+    padding:5%;
     font-size: 22px;
     color:#C38F8F;
 }
@@ -473,7 +473,7 @@ font-weight: 600;
     top:30%;
     left:45%; 
     color:#E5E3D8;
-    font-size:32px;
+    font-size:25px;
     gap:26px;
     width:54%;
     padding:2%;
@@ -509,6 +509,8 @@ font-weight: 600;
     padding:2%;
     margin-top:-10px;
 }
+
+
 
 /* CTA */
 .button {
