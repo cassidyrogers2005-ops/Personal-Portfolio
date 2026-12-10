@@ -373,7 +373,7 @@ body {
 .new-inner {
   display: flex;
   flex-direction: column;
-  max-width: 920px;
+  max-width: 700px;
   gap:20px;
 }
 
